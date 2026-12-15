@@ -4,17 +4,16 @@ app = Flask(__name__)
 
 MENU = {
     "Pizzas": [
-        {"nombre": "Muzza", "precio": 10000, "descripcion": "Mozzarella, aceitunas y orégano."},
-        {"nombre": "Fugazzeta", "precio": 10000, "descripcion": "Cebolla caramelizada y mozzarella."},
-        {"nombre": "Muzza c/ jamón", "precio": 13000, "descripcion": "Mozzarella y jamón cocido."},
-        {"nombre": "Napolitana", "precio": 13000, "descripcion": "Mozzarella, rodajas de tomate, ajo y albahaca."},
-        {"nombre": "Jamón y morrón", "precio": 15000, "descripcion": "Jamón cocido y morrones asados."}
+        {"nombre": "Muzza", "precio": 12000, "descripcion": "Mozzarella, aceitunas y orégano."},
+        {"nombre": "Huevo", "precio": 14000, "descripcion": "Cebolla caramelizada y mozzarella."},
+        {"nombre": "Muzza c/ jamón", "precio": 14000, "descripcion": "Mozzarella y jamón cocido."},
+        {"nombre": "Napolitana", "precio": 14000, "descripcion": "Mozzarella, rodajas de tomate, ajo y albahaca."},
     ]
 }
 
 EMPANADAS = {
     "titulo": "Empanadas",
-    "precios_texto": "Unidad $1.500 | Docena $25.000",
+    "precios_texto": "Unidad $1.800 | Docena $20.000",
     "gustos": ["Carne", "Carne picante", "Pollo", "Jamón y queso", "Verdura"]
 }
 
